@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f6ed">
-  <meta name="description" content="A little journey through the places that made you, and toward all the lovely places still ahead.">
+  <meta name="description" content="From Chengdu to Hong Kong, with a birthday detour along the way.">
   <title>The Scenic Route — Katherine at 25</title>
   <link rel="stylesheet" href="styles.css">
   <script src="journey.js" defer></script>
-  <noscript><style>.reveal[hidden]{display:block!important}.cake,.hotspot,.wish-cue,.replay{display:none!important}</style></noscript>
+  <noscript><style>.reveal[hidden]{display:block!important}.cake,.wish-cue,.replay{display:none!important}</style></noscript>
 </head>
 <body>
   <header class="trail-header">
@@ -36,100 +36,119 @@
       <div class="opening-light"></div>
       <div class="opening-copy">
         <h1 id="opening-title">The Scenic<br>Route <span>— Katherine at 25</span></h1>
-        <p>A little journey through the places that made you, and toward all the lovely places still ahead.</p>
-        <a class="scroll-link" href="#chengdu"><span class="scroll-symbol" aria-hidden="true"></span>Scroll to begin</a>
+        <p>From Chengdu to Hong Kong, with a birthday detour along the way.</p>
+        <a class="scroll-link" href="#chengdu" aria-label="Chengdu"><span class="scroll-symbol" aria-hidden="true"></span></a>
       </div>
     </section>
 
     <div class="chapters">
-      <div class="trail-divider" aria-hidden="true"><span></span><i></i><span></span></div>
+      <span class="waypoint" id="chengdu" style="top:28svh"></span>
+      <span class="waypoint" id="macau" style="top:128svh"></span>
+      <span class="waypoint" id="hong-kong" style="top:228svh"></span>
+      <span class="waypoint" id="work" style="top:328svh"></span>
+      <span class="waypoint" id="summit" style="top:620svh"></span>
+      <div class="landscape">
+        <button class="ticket glint" aria-label="Validate Katherine’s birthday pass and ride to Ngong Ping">
+          <span class="pass">
+            <small>NGONG PING 360　·　025</small>
+            <strong>Tung Chung → Ngong Ping</strong>
+            Katherine　 /　 Birthday pass
+            <span class="stamp" aria-hidden="true">★ 25 ★<br>ADMIT ONE</span>
+          </span>
+          <span class="stub" aria-hidden="true">025</span>
+        </button>
 
-      <section class="chapter chengdu" id="chengdu" aria-labelledby="chengdu-title">
+      <section class="chapter chengdu" aria-labelledby="chengdu-title">
         <div class="chapter-copy">
           <p class="chapter-age"><span aria-hidden="true"></span> 0–18</p>
-          <h2 id="chengdu-title">Chengdu <em>where the story began</em></h2>
-          <p class="chapter-detail">Familiar streets, early dreams, and the first version of you.</p>
-          <p class="chapter-hint">Tap the little + signs to look closer.</p>
+          <h2 id="chengdu-title">Chengdu</h2>
         </div>
         <figure class="postcard">
           <div class="stage" data-scene="chengdu">
             <picture class="painting">
-              <img src="assets/chengdu.webp" alt="Ginkgo leaves frame Chengdu’s Jinjiang riverfront, Anshun Bridge and a little tea stall." loading="lazy">
+              <img src="assets/river.webp" alt="Ginkgo leaves frame Chengdu’s Jinjiang riverfront, Anshun Bridge and a little tea stall." loading="eager">
             </picture>
             <div class="world" aria-hidden="true"><span class="traveler"></span></div>
-            <button type="button" class="hotspot" data-note="ginkgo" aria-label="Look at the ginkgo tree" aria-controls="chengdu-note" aria-expanded="false" style="--x:26%;--y:15%"><span aria-hidden="true">+</span></button>
-            <button type="button" class="hotspot" data-note="panda" aria-label="Find the little panda" aria-controls="chengdu-note" aria-expanded="false" style="--x:13%;--y:69%"><span aria-hidden="true">+</span></button>
-            <button type="button" class="hotspot" data-note="tea" aria-label="Stop for tea" aria-controls="chengdu-note" aria-expanded="false" style="--x:91%;--y:62%"><span aria-hidden="true">+</span></button>
-            <aside class="scene-note" id="chengdu-note" aria-live="polite" hidden>
-              <p class="note-title"></p>
-              <p class="note-text"></p>
-              <button type="button" class="note-close" aria-label="Close note">×</button>
-            </aside>
+            <div class="autumn" aria-hidden="true">
+              <i class="leaf"></i><i class="leaf"></i><i class="leaf"></i>
+              <i class="steam"></i>
+            </div>
           </div>
         </figure>
       </section>
 
-      <section class="chapter macau chapter-reverse" id="macau" aria-labelledby="macau-title">
+      <section class="chapter macau chapter-reverse" aria-labelledby="macau-title">
         <div class="chapter-copy">
           <p class="chapter-age"><span aria-hidden="true"></span> 18–22</p>
-          <h2 id="macau-title">Macau <em>where the world opened up a little wider</em></h2>
-          <p class="chapter-detail">University years, new streets, new rhythms, new horizons.</p>
+          <h2 id="macau-title">Macau</h2>
           <p class="chapter-place">University of Macau</p>
         </div>
         <figure class="postcard">
           <div class="stage" data-scene="macau">
             <picture class="painting">
-              <img src="assets/macau.webp" alt="Pastel Macau buildings line a stone-paved path by blue water." loading="lazy">
+              <img src="assets/macau.webp" alt="Pastel Macau buildings line a stone-paved path by blue water." loading="eager">
             </picture>
             <div class="world" aria-hidden="true"><span class="traveler"></span></div>
           </div>
         </figure>
       </section>
 
-      <section class="chapter hong-kong" id="hong-kong" aria-labelledby="hong-kong-title">
+      <section class="chapter hong-kong campus" aria-labelledby="hong-kong-title">
         <div class="chapter-copy">
-          <p class="chapter-age"><span aria-hidden="true"></span> 22–25</p>
-          <h2 id="hong-kong-title"><span class="chapter-city">Hong Kong</span> <em>where new chapters became real</em></h2>
-          <p class="chapter-detail">Where we met, where life kept unfolding, where you kept becoming you.</p>
-          <p class="chapter-place">From HKU to working in Hong Kong</p>
+          <p class="chapter-age"><span aria-hidden="true"></span> 2024–2026</p>
+          <h2 id="hong-kong-title"><span class="chapter-city">Hong Kong</span></h2>
+          <p class="chapter-place">The University of Hong Kong</p>
         </div>
         <figure class="postcard">
-          <div class="stage" data-scene="hong-kong">
+          <div class="stage" data-scene="hku">
+            <button class="tablet glint" data-open="ipad" aria-label="Katherine’s iPad" aria-haspopup="dialog"></button>
             <picture class="painting">
-              <img src="assets/hong-kong.webp" alt="A mountainside lookout above a green tram, Victoria Harbour, and the Hong Kong skyline." loading="lazy">
+              <img src="assets/wall.webp" alt="Sunlight falls across the crest and lettering on HKU’s red brick wall." loading="eager">
             </picture>
             <div class="world" aria-hidden="true"><span class="traveler"></span></div>
-            <button type="button" class="hotspot hotspot-meeting" data-note="meeting" aria-controls="hong-kong-note" aria-expanded="false" style="--x:73%;--y:62%">
-              <span class="meeting-mark" aria-hidden="true"><span>♥</span></span>
-              <span>Where we met</span>
-            </button>
           </div>
-          <aside class="scene-note meeting-note" id="hong-kong-note" aria-live="polite" hidden>
-            <p class="note-title"></p>
-            <p class="note-text"></p>
-            <button type="button" class="note-close" aria-label="Close note">×</button>
-          </aside>
         </figure>
       </section>
-    </div>
 
-    <section class="summit" id="summit" aria-labelledby="summit-title">
-      <div class="trail-divider" aria-hidden="true"><span></span><i></i><span></span></div>
-      <h2 id="summit-title">25 <em>not the end of the trail,<br> just a beautiful place to pause</em></h2>
+      <section class="chapter hong-kong chapter-reverse" aria-labelledby="work-title">
+        <div class="chapter-copy">
+          <p class="chapter-age"><span aria-hidden="true"></span> 2026 onwards</p>
+          <h2 id="work-title"><span class="chapter-city">Hong Kong</span></h2>
+          <p class="chapter-place">Quarry Bay</p>
+        </div>
+        <figure class="postcard">
+          <div class="stage" data-scene="work">
+            <picture class="painting">
+              <img src="assets/city.webp" alt="The sunlit office towers of Quarry Bay above King’s Road." loading="eager">
+            </picture>
+            <div class="world" aria-hidden="true"><span class="traveler"></span></div>
+            <span class="tram" aria-hidden="true">
+              <img src="assets/tram.webp" alt="">
+            </span>
+          </div>
+        </figure>
+      </section>
+
+      <div class="crossing">
+        <figure class="postcard"><div class="stage panorama" aria-label="Cable car views">
+          <img class="current" src="assets/bay.webp" alt="Tung Chung Bay from above">
+          <img src="assets/cabin.webp" alt="Katherine sitting by the window of a cable car">
+          <img src="assets/forest.webp" alt="Looking back over the treetops toward the sea">
+          <div class="cable"><span class="gondola" aria-hidden="true"><img src="assets/gondola.webp" alt=""></span></div>
+        </div></figure>
+      </div>
+
+      <section class="summit chapter" data-candle="unlit" aria-labelledby="summit-title">
+      <h2 id="summit-title">25</h2>
       <figure class="postcard summit-postcard">
         <div class="stage" data-scene="summit">
           <picture class="painting">
-            <img src="assets/summit.webp" alt="A birthday picnic with balloons, flowers and a gift overlooking the Hong Kong coast." loading="lazy">
+            <img src="assets/picnic.webp" alt="A birthday picnic with balloons, flowers and a gift overlooking the Hong Kong coast." loading="eager">
           </picture>
           <div class="world" aria-hidden="true"><span class="traveler"></span></div>
           <p class="wish-cue" id="wish-cue" role="status"></p>
           <button class="cake" type="button" aria-label="Light the candle" aria-controls="wish-cue birthday-letter">
             <span class="cake-drawing" aria-hidden="true">
-              <span class="cake-plate"></span>
-              <span class="cake-layer"></span>
-              <span class="cake-icing"></span>
-              <span class="cake-berry"></span>
-              <span class="candle"></span>
               <span class="flame"></span>
               <span class="candle-smoke"></span>
             </span>
@@ -138,6 +157,9 @@
         </div>
       </figure>
     </section>
+
+      </div>
+    </div>
 
     <section class="letter-section reveal" id="birthday-letter" aria-labelledby="letter-title" hidden>
       <article class="letter">
@@ -149,18 +171,34 @@
       </article>
     </section>
 
-    <section class="ending reveal" id="future" aria-labelledby="future-title" hidden>
+    <section class="ending reveal" id="future" aria-label="The trail ahead" hidden>
       <figure class="ending-view">
-        <picture class="painting">
-          <img src="assets/future.webp" alt="A path winds along the ridges above Hong Kong’s bays and islands in the evening light." loading="lazy">
-        </picture>
-        <figcaption><h2 id="future-title">Here’s to 25 years of becoming Katherine,<br>
-          <em>and all the lovely places life will take you next.</em></h2></figcaption>
+        <div class="ending-camera">
+          <picture class="painting">
+            <img src="assets/future.webp" alt="Katherine stands on the hillside, looking out over the winding trail, the bays and the islands beyond." loading="eager">
+          </picture>
+          <svg class="sea-light" viewBox="0 0 1000 667" aria-hidden="true">
+            <path d="M578 336h7m3 0h2m-18 3h8m6 2h4 M834 429h12m-20 3h5m16 1h3"/>
+            <path d="M763 361h4m4 0h9m-22 3h6m7 1h5 M505 511h8m-15 3h5m4 1h3"/>
+            <path d="M640 384h4m2 0h10m-23 3h8m5 1h4 M782 479h13m-21 3h4m2 1h4"/>
+          </svg>
+          <span class="overlook" aria-hidden="true"></span>
+        </div>
       </figure>
       <div class="ending-actions">
         <button class="replay" type="button"><span aria-hidden="true">↺</span> Replay</button>
       </div>
     </section>
   </main>
+  <dialog id="ipad" aria-label="Katherine’s iPad">
+    <button class="note-close" aria-label="Close iPad">×</button>
+    <header>‹　Notebooks　　 /　　 HKU　　✎</header>
+    <article>
+      <small>01　 /　 2024</small>
+      <h2>Orientation</h2>
+      <p><mark>Before class</mark><br>□　Check timetable<br>□　Download slides<br>□　Charge Pencil</p>
+      <aside><b>Orientation, 2024</b><br>We sat next to each other at orientation. Then came more classes and plenty of meals together. :)</aside>
+    </article>
+  </dialog>
 </body>
 </html>
